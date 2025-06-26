@@ -1,0 +1,18 @@
+# ignore Python bytecode and caches
+__pycache__/
+*.pyc
+
+# ignore database
+db.sqlite3
+
+# ignore logs
+*.log
+
+# ignore environment files
+
+# ignore virtualenvs 
+*.venv/
+venv/
+
+config.bat
+node_modules
